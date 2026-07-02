@@ -1,0 +1,25 @@
+# Large data files (exceed GitHub 100MB limit)
+*.jsonl
+redrob-ranker/data/embeddings.npz
+redrob-ranker/data/evidence_metadata.json
+redrob-ranker/data/evidence.parquet
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# macOS
+__MACOSX/
+.DS_Store
+
+# Zip files
+*.zip
+
+# IDE
+.vscode/
+.idea/
